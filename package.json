@@ -8,7 +8,7 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "lodash-amd": "3.9.3",
+    "lodash-amd": "4.18.1",
     "jquery": "2.1.4",
     "can": "2.3.9",
     "font-awesome": "4.3.0",
