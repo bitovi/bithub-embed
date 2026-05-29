@@ -20,7 +20,7 @@
     "bootstrap": "3.3.4",
     "steal-qunit": "0.0.4",
     "funcunit": "3.0.0",
-    "moment": "2.10.3"
+    "moment": "2.29.4"
   },
   "system": {
   },
